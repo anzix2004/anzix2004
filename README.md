@@ -1,32 +1,28 @@
-<p>
-  <a href="https://github.com/anzix2004">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=anzix2004&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F193572256%3Fu%3D61129cc3abfbb5f1745adbef5d389e27908d4229%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=anzix2004&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F193572256%3Fu%3D61129cc3abfbb5f1745adbef5d389e27908d4229%26v%3D4&amp;mode=light" alt="anzix2004 — Architectural Blueprint CAD" width="100%"></picture>
-  </a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=anzix2004&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=anzix2004&mode=dark&v=2026-11-11" width="100%" alt="Muhammed Anzil's repositories as a metro map, one line per language" />
+</picture>
 
-<p>
-  <a href="https://github.com/anzix2004"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=anzix2004&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=anzix2004&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@anzix2004" height="32"></picture></a>
-  <a href="https://github.com/anzix2004/chunnifire"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=anzix2004&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=chunnifire&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=anzix2004&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=chunnifire&amp;mode=light" alt="chunnifire" height="32"></picture></a>
-  <a href="https://github.com/anzix2004?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=anzix2004&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=anzix2004&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
-</p>
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=anzix2004&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=anzix2004&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=anzix2004&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=anzix2004&mode=dark&v=2026-11-11" width="100%" alt="About Muhammed Anzil: Open-source maintainer" />
+</picture>
 
-<p>
-  <a href="https://github.com/anzix2004/chunnifire"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=anzix2004&amp;skin=blueprint-cad&amp;i=0&amp;r=chunnifire&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=anzix2004&amp;skin=blueprint-cad&amp;i=0&amp;r=chunnifire&amp;mode=light" alt="chunnifire" width="49%"></picture></a>&nbsp;<a href="https://github.com/anzix2004/firegame"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=anzix2004&amp;skin=blueprint-cad&amp;i=1&amp;r=firegame&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=anzix2004&amp;skin=blueprint-cad&amp;i=1&amp;r=firegame&amp;mode=light" alt="firegame" width="49%"></picture></a>
-</p>
+<a href="https://github.com/anzix2004/Multi_Agent_Hospital_Assistance"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=anzix2004&i=0&r=Multi_Agent_Hospital_Assistance&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=anzix2004&i=0&r=Multi_Agent_Hospital_Assistance&mode=dark&v=2026-11-11" width="49%" alt="Multi_Agent_Hospital_Assistance: " /></picture></a> <a href="https://github.com/anzix2004/StrokeRiskPredctionSystemFlask"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=anzix2004&i=1&r=StrokeRiskPredctionSystemFlask&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=anzix2004&i=1&r=StrokeRiskPredctionSystemFlask&mode=dark&v=2026-11-11" width="49%" alt="StrokeRiskPredctionSystemFlask: Stroke is a leading cause of death and disability worldwide, where early diagnosis and timely intervention are crucial to improving patient outcomes. However, complex risk factors and limited access to healthcare professionals often delay diagnosis. Addressing this issue, the Stroke Risk Prediction System has been developed as an advanced platform " /></picture></a>
+<a href="https://github.com/anzix2004/anzix2004"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=anzix2004&i=2&r=anzix2004&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=anzix2004&i=2&r=anzix2004&mode=dark&v=2026-11-11" width="49%" alt="anzix2004: " /></picture></a> <a href="https://github.com/anzix2004/chunnifire"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=anzix2004&i=3&r=chunnifire&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=anzix2004&i=3&r=chunnifire&mode=dark&v=2026-11-11" width="49%" alt="chunnifire: " /></picture></a>
 
-<p>
-  <a href="https://github.com/anzix2004/Multi_Agent_Hospital_Assistance"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=anzix2004&amp;skin=blueprint-cad&amp;i=2&amp;r=Multi_Agent_Hospital_Assistance&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=anzix2004&amp;skin=blueprint-cad&amp;i=2&amp;r=Multi_Agent_Hospital_Assistance&amp;mode=light" alt="Multi_Agent_Hospital_Assistance" width="49%"></picture></a>&nbsp;<a href="https://github.com/anzix2004/Dsml"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=anzix2004&amp;skin=blueprint-cad&amp;i=3&amp;r=Dsml&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=anzix2004&amp;skin=blueprint-cad&amp;i=3&amp;r=Dsml&amp;mode=light" alt="Dsml" width="49%"></picture></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=anzix2004&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=anzix2004&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML, Jupyter Notebook, Python, Java, CSS, C" />
+</picture>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=anzix2004&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=anzix2004&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=anzix2004&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=anzix2004&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<p>
-  <a href="https://github.com/anzix2004"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=anzix2004&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=anzix2004&amp;skin=blueprint-cad&amp;mode=light" alt="anzix2004's contribution space shooter" width="100%"></picture></a>
-</p>
+<a href="https://github.com/anzix2004">GitHub</a>
 
+<sub>Commit Metro · every line is a language, every stop a project 
